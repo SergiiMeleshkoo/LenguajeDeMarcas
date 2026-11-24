@@ -73,13 +73,13 @@ nav a:hover {
 }
 
 .redes {
-    display: flex;
-    font-size: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
     margin-top: 10px;
 }
 
 article {
-    width: 33.3%;
     padding: 10px;
     border: 1px solid white;
 }
@@ -142,12 +142,13 @@ footer {
 .iconos-footer {
     background-color: #eee;
     padding: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .iconos-footer a {
-    display: inline-block;
     margin: 0 2px;
-    vertical-align: middle;
 }
 
 .iconos-footer img {
