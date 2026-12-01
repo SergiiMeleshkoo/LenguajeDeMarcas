@@ -54,12 +54,14 @@ nav {
 }
 
 nav ul {
+    display: flex;
+    justify-content: center;
     margin: 0;
+    list-style: none;
     padding: 12px;
 }
 
 nav li {
-    display: inline-block;
     margin: 0 18px;
 }
 
@@ -83,15 +85,18 @@ h2 {
     color: #2f5d46;
 }
 
-.tarjeta {
+.tarjetas {
+    display: flex;
+    justify-content:space-around;
+}
+
+.subtarjeta {
     width: 270px;
-    display: inline-block;
-    vertical-align: top;
     margin: 10px 12px;
     border: 1px solid #ccc;
     border-radius: 8px;
     position: relative;
-    overflow: hidden;
+
 }
 
 .foto {
@@ -121,15 +126,15 @@ h2 {
     font-size: 12px;
 }
 
-.texto-tarjeta {
+.subtarjeta p,h3 {
     padding: 0 14px 12px;
 }
 
-.texto-tarjeta h3 {
+.subtarjeta h3 {
     margin-bottom: 5px;
 }
 
-.texto-tarjeta p {
+.subtarjeta p {
     margin-top: 5px;
 }
 
