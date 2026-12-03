@@ -1,0 +1,190 @@
+/* Estilos generales */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #10101a;
+    color: #eeeeF5;
+    font-family: Arial, Helvetica, sans-serif;
+    position: static;
+}
+
+/* Menú lateral fijo */
+nav {
+    width: 200px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #080811;
+    padding: 22px 18px;
+    border-right: 2px solid #ff4f81;
+}
+
+.logo {
+    color: #ff4f81;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin: 0 0 35px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li {
+    margin-bottom: 22px;
+}
+
+nav a {
+    color: #eeeeF5;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #38e1d0;
+}
+
+/* Contenido principal */
+main {
+    margin-left: 200px;
+    padding: 0 30px 25px;
+}
+
+/* Portada */
+header {
+    height: 300px;
+    background-color: #291b48;
+    position: relative;
+    margin: 0 -30px 25px;
+}
+
+.portada {
+    position: absolute;
+    left: 30px;
+    bottom: 30px;
+}
+
+.portada h1 {
+    color: #38e1d0;
+    margin: 0 0 8px;
+    font-size: 32px;
+}
+
+.portada p {
+    margin: 0;
+    color: #ddddE8;
+}
+
+/* Secciones y títulos pegajosos */
+section {
+    margin-bottom: 45px;
+}
+
+h2 {
+    color: #38e1d0;
+    font-size: 22px;
+    padding: 12px 0;
+    border-bottom: 2px solid #38e1d0;
+    background-color: #10101a;
+    position: sticky;
+    top: 0;
+    z-index: 2;
+}
+
+/* Línea temporal del programa */
+.horario {
+    list-style: none;
+    margin: 25px 0 0 10px;
+    padding: 0 0 0 28px;
+    position: relative;
+}
+
+.horario::before {
+    content: "";
+    position: absolute;
+    left: 8px;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background-color: #ff4f81;
+}
+
+.horario li {
+    position: relative;
+    margin-bottom: 24px;
+    padding-left: 8px;
+    color: #eeeeF5;
+}
+
+.horario li::before {
+    content: "";
+    position: absolute;
+    left: -26px;
+    top: 4px;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background-color: #38e1d0;
+}
+
+.horario strong {
+    color: #ff4f81;
+    margin-right: 12px;
+}
+
+/* Etiquetas de artistas */
+.cartel {
+    padding: 20px 0;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.cartel span {
+    border: 2px solid #ff4f81;
+    border-radius: 25px;
+    padding: 10px 17px;
+    margin: 5px 7px 5px 0;
+    color: #FFFFFF;
+}
+
+.cartel span:first-child {
+    background-color: #ff4f81;
+    color: #FFFFFF;
+}
+
+/* Preguntas frecuentes */
+.faq {
+    height: 170px;
+    overflow: auto;
+    border: 2px solid #38e1d0;
+    padding: 12px;
+    margin-top: 20px;
+}
+
+.faq p {
+    margin: 8px 0 14px;
+    line-height: 1.5;
+}
+
+.faq strong {
+    color: #38e1d0;
+}
+
+/* Pie de página */
+footer {
+    background-color: #080811;
+    margin: 35px -30px 0;
+    padding: 22px 30px;
+    color: #aaaaB8;
+    font-size: 13px;
+}
